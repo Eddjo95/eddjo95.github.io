@@ -1,5 +1,7 @@
 # Site vitrine DeNy & Son's
 
+**Voir le site en ligne : [https://eddjo95.github.io](https://eddjo95.github.io)**
+
 Site vitrine de DeNy & Son's : solutions technologiques ERP et RPA (Odoo, RPA, consulting, formation, GED, développement de sites et d'applications, monitoring).
 
 - Une seule page HTML statique : `index.html`, sans dépendance à compiler.
