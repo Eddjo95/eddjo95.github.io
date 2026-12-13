@@ -13,3 +13,7 @@ Site vitrine de DeNy & Son's : solutions technologiques ERP et RPA (Odoo, RPA, c
 - Coordonnées réelles (e-mail, téléphone) à la place des exemples.
 - Champs surlignés de la page Mentions légales.
 - Logo définitif et vrais projets.
+
+## Mettre à jour le site
+
+Modifier `index.html`, puis envoyer la modification sur la branche `main` : GitHub Pages republie le site en une à deux minutes.
