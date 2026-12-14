@@ -16,4 +16,4 @@ Site vitrine de DeNy & Son's : solutions technologiques ERP et RPA (Odoo, RPA, c
 
 ## Mettre à jour le site
 
-Modifier `index.html`, puis envoyer la modification sur la branche `main` : GitHub Pages republie le site en une à deux minutes.
+Modifier `index.html`, puis envoyer la modification sur la branche `master` : GitHub Pages republie le site en une à deux minutes.
